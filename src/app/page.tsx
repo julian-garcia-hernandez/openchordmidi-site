@@ -1,17 +1,13 @@
+import { Downloads } from "@/components/downloads";
 import { Navigation } from "@/components/navigation";
+import { TitleCard } from "@/components/title-card";
 export default function Home() {
   return (
     <div className="min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
       <Navigation />
       <main className="mx-auto max-w-2xl px-4 pb-16 sm:px-6 sm:pb-24 lg:max-w-7xl lg:px-8">
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            OpenChordMIDI
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            A chord learning tool for midi enthusiasts.
-          </p>
-        </div>
+        <TitleCard />
+        <Downloads />
       </main>
     </div>
   );
