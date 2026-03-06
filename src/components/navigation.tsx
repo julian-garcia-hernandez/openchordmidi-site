@@ -1,4 +1,4 @@
-const navigation = ['Download', 'Learn', 'About', 'Support'];
+const navigation = ['Download', 'About', 'Support'];
 
 export function Navigation() {
     return (
